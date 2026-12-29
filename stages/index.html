@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>STAGEs &middot; Static-Temporal Adaptive Gaussian Estimation</title>
+  <meta name="description" content="Explore static and dynamic 3D Gaussian reconstructions from single images, multi-view images, monocular videos and synchronized videos.">
+  <meta name="author" content="Yinglong Li, Donghui Shen, Xiaoyu Zhang, Zhichao Ye, Hongyu Wu, Lili Wang, Aimin Hao, Guofeng Zhang, Haomin Liu">
+  <meta name="citation_title" content="STAGEs: Static-Temporal Adaptive Gaussian Estimation">
+  <meta name="citation_author" content="Li, Yinglong">
+  <meta name="citation_author" content="Shen, Donghui">
+  <meta name="citation_author" content="Zhang, Xiaoyu">
+  <meta name="citation_author" content="Ye, Zhichao">
+  <meta name="citation_author" content="Wu, Hongyu">
+  <meta name="citation_author" content="Wang, Lili">
+  <meta name="citation_author" content="Hao, Aimin">
+  <meta name="citation_author" content="Zhang, Guofeng">
+  <meta name="citation_author" content="Liu, Haomin">
+  <meta name="citation_publication_date" content="2026/12/26">
+  <meta name="citation_arxiv_id" content="2612.42756">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.42756">
+  <link rel="canonical" href="https://inspatio.github.io/stages/">
+  <meta property="og:title" content="STAGEs: Static-Temporal Adaptive Gaussian Estimation">
+  <meta property="og:url" content="https://inspatio.github.io/stages/">
+  <meta property="og:description" content="Feed-forward Gaussian reconstruction from images and videos.">
+  <meta property="og:image" content="https://inspatio.github.io/stages/assets/social.jpg">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css?v=12">
+  <script type="importmap">{"imports":{"three":"./assets/vendor/three/three.module.js?v=4"}}</script>
+  <script type="module" src="main.js?v=8"></script>
+</head>
+<body id="top">
+  <header class="publication">
+    <h1>STAGEs</h1>
+    <p class="subtitle">Static-Temporal Adaptive Gaussian Estimation</p>
+    <div class="authors"><span>Yinglong Li<sup>1,2</sup></span>
+      <span>Donghui Shen<sup>2</sup></span>
+      <span>Xiaoyu Zhang<sup>2</sup></span>
+      <span>Zhichao Ye<sup>2</sup></span>
+      <span>Hongyu Wu<sup>1&dagger;</sup></span>
+      <span>Lili Wang<sup>1</sup></span>
+      <span>Aimin Hao<sup>1</sup></span>
+      <span>Guofeng Zhang<sup>2,3&dagger;</sup></span>
+      <span>Haomin Liu<sup>2</sup></span></div>
+    <div class="affiliations">
+      <span><sup>1</sup> State Key Laboratory of Virtual Reality Technology and Systems, Beihang University</span>
+      <span><sup>2</sup> InSpatio Research</span>
+      <span><sup>3</sup> State Key Lab of CAD&amp;CG, Zhejiang University</span>
+    </div>
+    <p class="correspondence"><sup>&dagger;</sup> Corresponding authors</p>
+    <nav aria-label="Publication resources">
+      <a href="https://arxiv.org/abs/2612.42756" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#book-open"></use></svg>arXiv</a>
+      <a href="https://arxiv.org/pdf/2612.42756" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#file-text"></use></svg>PDF</a>
+      <a href="https://github.com/inspatio/stages" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#github"></use></svg>Code</a>
+      <a href="https://huggingface.co/inspatio/stages" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#box"></use></svg>Weights</a>
+      <a href="#citation"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#quote"></use></svg>BibTeX</a>
+    </nav>
+  </header>
+  <main>
+    <section class="matrix" aria-label="Interactive reconstructions">
+      <p class="scene-prompt">
+        <svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#mouse-pointer-click"></use></svg>
+        Click any quadrant to explore interactive GS scenes.
+      </p>
+      <div class="quadrants">
+        <img src="assets/figures/teaser.webp" alt="STAGEs reconstructs static and dynamic scenes from one or more cameras." width="2620" height="1764" fetchpriority="high">
+        <a href="#scene/kittens" data-mode="single" class="quadrant single" aria-label="View 7 GS scenes: Single image">
+          <span class="scene-link">View <span>7 </span>GS<span> scenes</span><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#arrow-up-right"></use></svg></span>
+        </a>
+        <a href="#scene/teddy" data-mode="multi" class="quadrant multi" aria-label="View 5 GS scenes: Multi-view images">
+          <span class="scene-link">View <span>5 </span>GS<span> scenes</span><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#arrow-up-right"></use></svg></span>
+        </a>
+        <a href="#scene/horse" data-mode="video" class="quadrant video" aria-label="View 4 GS scenes: Monocular video">
+          <span class="scene-link">View <span>4 </span>GS<span> scenes</span><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#arrow-up-right"></use></svg></span>
+        </a>
+        <a href="#scene/kitchen" data-mode="sync" class="quadrant sync" aria-label="View 1 GS scene: Synchronized videos">
+          <span class="scene-link">View <span>1 </span>GS<span> scene</span><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#arrow-up-right"></use></svg></span>
+        </a>
+      </div>
+    </section>
+    <section id="abstract" class="band tint">
+      <div class="reading">
+        <h2>Abstract</h2>
+        <p>Free-viewpoint exploration of dynamic scenes requires temporally faithful reconstruction and coherent appearance under viewpoint changes. We present <strong>STAGEs</strong>, <strong>S</strong>tatic-<strong>T</strong>emporal <strong>A</strong>daptive <strong>G</strong>aussian <strong>Es</strong>timation, a unified feed-forward framework for Gaussian scene reconstruction from single images, static multi-view images, monocular videos, and synchronized multi-view videos, without per-scene optimization. STAGEs estimates cameras and depth with a frozen geometry backbone, then combines geometric features, appearance, and camera rays to predict Gaussian attributes and dynamic probabilities. These probabilities guide static&ndash;temporal fusion: static Gaussians are aggregated across views and time, while dynamic Gaussians are fused only within each observed timestamp. Our training objectives encourage coherent surface appearance and complete coverage, reducing fragmented, point-like artifacts during viewpoint changes. The resulting dynamic Gaussian scenes support free-viewpoint navigation at observed times, with adjustable spatial fusion. Experiments demonstrate strong performance in static multi-view and monocular dynamic reconstruction.</p>
+      </div>
+    </section>
+    <section class="band wide">
+      <h2>Method Overview</h2>
+      <figure>
+        <a class="zoom" href="assets/figures/overview.webp"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#expand"></use></svg><img src="assets/figures/overview.webp" loading="lazy" alt="STAGEs network, from geometry and ray encoding through prediction and static-temporal fusion"></a>
+        <figcaption>One network predicts Gaussian attributes and motion probabilities. Static content is shared across all views and times, while moving content is fused separately at each timestamp.</figcaption>
+      </figure>
+    </section>
+    <section class="band wide comparisons" id="nvs">
+      <h2>Novel-view Synthesis</h2>
+      <div class="switch" role="group" aria-label="Comparison type">
+        <button data-comparison="static" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#images"></use></svg>Static</button>
+        <button data-comparison="dynamic" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#video"></use></svg>Dynamic</button>
+      </div>
+      <label class="method-picker">Compare with <select id="baseline"></select></label>
+      <div id="comparisons"></div>
+      <p id="reference-note" hidden>For the 4× renders, the reference images are bicubic enlargements of the evaluation targets.</p>
+      <a id="comparison" class="paper-comparison" href="assets/figures/static_qualitative.webp" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#book-open"></use></svg>Paper figure</a>
+    </section>
+    <section class="band tint" id="citation">
+      <div class="reading">
+        <div class="split"><h2>BibTeX</h2><button id="copy"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#copy"></use></svg><span>Copy</span></button></div>
+        <pre><code>@misc{li2026stagesstatictemporaladaptivegaussian,
+  title={STAGEs: Static-Temporal Adaptive Gaussian Estimation},
+  author={Yinglong Li and Donghui Shen and Xiaoyu Zhang and Zhichao Ye and Hongyu Wu and Lili Wang and Aimin Hao and Guofeng Zhang and Haomin Liu},
+  year={2026},
+  eprint={2612.42756},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2612.42756}
+}</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="lightbox" aria-label="Full resolution figure">
+    <button class="icon-btn" title="Close" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#x"></use></svg></button>
+    <img alt="">
+  </dialog>
+  <dialog id="input-dialog" aria-label="Full size input"><button class="icon-btn" aria-label="Close" title="Close"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#x"></use></svg></button><div></div></dialog>
+  <dialog id="explorer" aria-labelledby="case-title">
+    <div class="workspace">
+      <div class="case-header">
+        <div class="case-info">
+          <span id="mode"></span>
+          <h2 id="case-title"></h2>
+        </div>
+        <button id="close" class="icon-btn" aria-label="Close" title="Close"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#x"></use></svg></button>
+      </div>
+      <div class="case-body">
+        <aside id="input-panel" aria-label="Reconstruction input">
+          <div class="input-head">
+            <h3 id="input-label">Input</h3>
+            <button class="icon-btn" id="expand-input" title="Enlarge input" aria-label="Enlarge input"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#expand"></use></svg></button>
+          </div>
+          <div id="inputs"></div>
+        </aside>
+      <div id="viewport">
+        <div id="screen">
+        <div id="standby" hidden>
+          <div class="choices">
+            <button id="load-scene"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#box"></use></svg>Load 3D scene<span id="transfer"></span></button>
+            <button id="load-both" hidden><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#layers"></use></svg>Load with 4× interpolation<span id="both-size"></span></button>
+          </div>
+        </div>
+        <div id="stage" hidden aria-label="Gaussian reconstruction" tabindex="0"></div>
+        <div id="error" hidden><p></p><button id="retry"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#rotate-ccw"></use></svg>Retry</button></div>
+        <div id="view-tools" hidden>
+          <button id="reset" class="icon-btn" title="Reset camera" aria-label="Reset camera"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#rotate-ccw"></use></svg></button>
+          <button id="fullscreen" class="icon-btn" title="Full screen" aria-label="Full screen"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#maximize"></use></svg></button>
+        </div>
+        </div>
+        <div id="controls" hidden>
+          <div id="loading" role="status" hidden><progress aria-label="Scene loading" max="1"></progress><output>Loading scene</output></div>
+          <div id="timeline" hidden>
+            <button id="play" class="icon-btn" title="Play" aria-label="Play"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#play"></use></svg></button>
+            <input id="seek" type="range" min="0" max="23" value="0" aria-label="Frame">
+            <output id="counter"></output>
+          </div>
+          <div class="options">
+            <div id="layers" role="group" aria-label="Gaussian layers">
+              <label><input type="checkbox" id="show-static" checked>Static GS</label>
+              <label><input type="checkbox" id="show-dynamic" checked>Dynamic GS</label>
+              <label id="interpolated-label" hidden><input type="checkbox" id="show-interpolated" checked>Interpolated GS</label>
+              <button id="load-interpolation"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#layers"></use></svg><span>Load 4× interpolation</span><small></small></button>
+            </div>
+            <div id="depth">
+              <label><input type="checkbox" id="depth-enabled" checked>Depth filter</label>
+              <input id="depth-threshold" type="range" min="0" max="1" step="0.001" value="0.5" aria-label="Depth threshold">
+              <output id="depth-value" for="depth-threshold">0.070</output>
+            </div>
+          </div>
+          <p id="extra-error" role="alert" hidden>Interpolation unavailable. Try again.</p>
+        </div>
+      </div>
+      </div>
+      <div class="case-footer">
+        <button class="icon-btn" id="previous" title="Previous scene" aria-label="Previous scene"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#chevron-left"></use></svg></button>
+        <div id="case-list" aria-label="Scenes"></div>
+        <button class="icon-btn" id="next" title="Next scene" aria-label="Next scene"><svg class="icon" aria-hidden="true"><use href="assets/icons/symbols.svg#chevron-right"></use></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
