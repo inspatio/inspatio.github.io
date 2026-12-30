@@ -1,4 +1,16 @@
 const $ = id => document.getElementById(id);
+
+const moreWorks = document.querySelector('.more-works-container');
+document.addEventListener('click', event => {
+  if (!moreWorks.contains(event.target)) moreWorks.open = false;
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && moreWorks.open) {
+    moreWorks.open = false;
+    moreWorks.querySelector('summary').focus();
+  }
+});
+
 // The compressed scene sizes are embedded so browsing never probes the scene files.
 const sizes = {
  "bear": [31060240,35968332],
