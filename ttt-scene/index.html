@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="TTT-Scene brings persistent scene memory to real-time interactive 4D scene generation. Explore, revisit, share, and personalize generated scenes.">
+<meta name="theme-color" content="#fafaf8">
+<title>TTT-Scene — Persistent Scene Memory</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="story.css">
+<link rel="stylesheet" href="research.css">
+<script src="revisit.js" defer></script>
+<script src="story.js" defer></script>
+<script type="module" src="research.js"></script>
+<meta name="citation_title" content="TTT-Scene: Persistent Scene Memory for Real-Time Interactive 4D Scene Generation">
+<meta name="citation_author" content="YiPeng Chen">
+<meta name="citation_author" content="Zhichao Ye">
+<meta name="citation_author" content="Xiaoyu Zhang">
+<meta name="citation_author" content="Donghui Shen">
+<meta name="citation_author" content="Chaoran Tian">
+<meta name="citation_author" content="Zhenzhou Fan">
+<meta name="citation_author" content="Guofeng Zhang">
+<meta name="citation_author" content="Haomin Liu">
+<link rel="alternate" type="application/x-bibtex" href="TTT-Scene.bib">
+<script defer src="cite.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+ <nav class="nav wrap" aria-label="Main navigation">
+  <a class="brand" href="#main" aria-label="TTT-Scene home"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M5 5h14v14H5zM12 12h15v15H12z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 12h7v7h-7z" fill="#b64c35"/></svg>TTT-SCENE</a>
+  <div class="nav-links"><a href="#explore">Explore</a><a href="#moments">Reconstruction</a><a href="#share">Share</a><a href="#personalize">Personalize</a><a href="#compare">Compare</a><a href="#citation">Cite</a></div>
+ </nav>
+</header>
+<main id="main">
+<section id="intro" class="story" aria-labelledby="project-title">
+ <div class="hero-intro">
+  <h1 id="project-title"><span>TTT-<em>Scene</em>: Persistent</span> Scene Memory for <span>Real-Time</span> Interactive 4D Scene Generation</h1>
+  <div class="publication">
+   <div class="byline"><span>YiPeng Chen<sup>1</sup></span> <span>Zhichao Ye<sup>2</sup></span> <span>Xiaoyu Zhang<sup>2</sup></span> <span>Donghui Shen<sup>2</sup></span> <span>Chaoran Tian<sup>1</sup></span> <span>Zhenzhou Fan<sup>1</sup></span> <span>Guofeng Zhang<sup>1,2,†</sup></span> <span>Haomin Liu<sup>2</sup></span></div>
+   <div class="institutions"><span><sup>1</sup> State Key Laboratory of CAD&amp;CG, Zhejiang University</span> <span><sup>2</sup> InSpatio</span></div>
+   <p class="correspondence"><sup>†</sup> Corresponding author</p>
+   <div class="resources">
+    <a class="primary" href="assets/TTT-Scene.pdf" target="_blank" rel="noopener"><i class="pdf-icon"></i>Paper PDF</a>
+    <a href="https://github.com/inspatio/TTT-Scene" target="_blank" rel="noopener"><i class="repo-icon"></i>Code</a>
+    <span class="pending"><i class="box-icon"></i>Weights <small>Coming soon</small></span>
+    <a href="#film"><i class="movie-icon"></i>Full film</a>
+    <a href="#citation"><i class="cite-icon"></i>Cite</a>
+   </div>
+  </div>
+ </div>
+ <div class="stage opening">
+  <video class="gallery" muted playsinline preload="none" poster="assets/story/gallery.jpg" data-clip="gallery" aria-label="Six generated scenes during exploration"></video>
+  <div hidden class="visit-grid">
+   <figure><img src="assets/story/r309-render.jpg" alt="Scene 1: Render" width="832" height="480"><figcaption>Render</figcaption></figure>
+   <figure><img src="assets/story/r309-visit1.jpg" alt="Scene 1: First visit" width="832" height="480"><figcaption>First visit</figcaption></figure>
+   <figure><img src="assets/story/r309-visit2.jpg" alt="Scene 1: Revisit" width="832" height="480"><figcaption>Revisit</figcaption></figure>
+   <figure><img src="assets/story/r324-render.jpg" alt="Scene 2: Render" width="832" height="480"></figure>
+   <figure><img src="assets/story/r324-visit1.jpg" alt="Scene 2: First visit" width="832" height="480"></figure>
+   <figure><img src="assets/story/r324-visit2.jpg" alt="Scene 2: Revisit" width="832" height="480"></figure>
+  </div>
+  <div hidden class="visit-grid">
+   <figure><img src="assets/story/r348-render.jpg" alt="Scene 3: Render" width="832" height="480"><figcaption>Render</figcaption></figure>
+   <figure><img src="assets/story/r348-visit1.jpg" alt="Scene 3: First visit" width="832" height="480"><figcaption>First visit</figcaption></figure>
+   <figure><img src="assets/story/r348-visit2.jpg" alt="Scene 3: Revisit" width="832" height="480"><figcaption>Revisit</figcaption></figure>
+   <figure><img src="assets/story/r361-render.jpg" alt="Scene 4: Render" width="832" height="480"></figure>
+   <figure><img src="assets/story/r361-visit1.jpg" alt="Scene 4: First visit" width="832" height="480"></figure>
+   <figure><img src="assets/story/r361-visit2.jpg" alt="Scene 4: Revisit" width="832" height="480"></figure>
+  </div>
+  <div hidden class="visit-grid">
+   <figure><img src="assets/story/r373-render.jpg" alt="Scene 5: Render" width="832" height="480"><figcaption>Render</figcaption></figure>
+   <figure><img src="assets/story/r373-visit1.jpg" alt="Scene 5: First visit" width="832" height="480"><figcaption>First visit</figcaption></figure>
+   <figure><img src="assets/story/r373-visit2.jpg" alt="Scene 5: Revisit" width="832" height="480"><figcaption>Revisit</figcaption></figure>
+   <figure><img src="assets/story/r74-render.jpg" alt="Scene 6: Render" width="832" height="480"></figure>
+   <figure><img src="assets/story/r74-visit1.jpg" alt="Scene 6: First visit" width="832" height="480"></figure>
+   <figure><img src="assets/story/r74-visit2.jpg" alt="Scene 6: Revisit" width="832" height="480"></figure>
+  </div>
+ </div>
+ <div class="steps"><button data-step="0">Scenes</button><button data-step="1">Revisit 1</button><button data-step="2">Revisit 2</button><button data-step="3">Revisit 3</button><button class="replay" title="Replay" aria-label="Replay">↻</button><button class="pause" title="Pause" aria-label="Pause">Ⅱ</button></div>
+</section>
+<section id="explore" class="story"><div class="heading"><div><p class="eyebrow">Real-time exploration</p><h2 id="explore-title">Go somewhere new.<br>Come back to <em>the same place.</em></h2></div><div class="steps"><button class="replay" title="Replay" aria-label="Replay">↻</button><button class="pause" title="Pause" aria-label="Pause">Ⅱ</button></div></div>
+<div class="stage live"><video muted playsinline loop controls preload="none" poster="assets/explore.jpg" data-clip="../explore" aria-label="Keyboard-controlled exploration"></video>
+</div></section>
+<section id="moments">
+ <div class="heading"><div><p class="eyebrow">Dynamic scenes</p><h2>Reconstruction <em>from&nbsp;video</em></h2></div>
+  <div class="steps"><button data-room="boy" aria-pressed="true">Living room</button><button data-room="kitchen" aria-pressed="false">Kitchen</button></div>
+ </div>
+ <div class="duo">
+  <div><h3>Generated video</h3><video id="motion" muted playsinline loop preload="none" poster="assets/research/boy.jpg" aria-label="Generated video"></video>
+   <div class="transport"><button id="toggle" class="tool" title="Play"><i class="play"></i></button><input type="range" id="scrub" aria-label="Video frame" min="0" max="129" value="0"><output id="counter">F0</output></div>
+  </div>
+  <div><h3>Point cloud</h3><div class="viewport"><canvas id="cloud" tabindex="0" aria-label="Point cloud, drag or use arrow keys to rotate"></canvas></div>
+   <div class="transport"><div id="samples"></div><button class="tool" id="expandView" title="Expand reconstruction" aria-label="Expand reconstruction"><i class="expandIcon"></i></button><button class="tool" id="resetView" title="Reset view" aria-label="Reset view"><i class="restore"></i></button></div>
+  </div>
+ </div>
+ <p class="note">Three moments reconstructed from the video, offset for clarity. Colored paths illustrate successive camera rotations.</p>
+</section>
+
+
+<section id="share" class="story"><div class="heading"><div><p class="eyebrow">Shared scene memory</p><h2 id="share-title">Different paths.<br><em>A shared scene.</em></h2></div><div class="steps"><button data-step="0">A explores</button><button data-step="1">B & C explore</button><button data-step="2">Shared view</button><button class="replay" title="Replay" aria-label="Replay">↻</button><button class="pause" title="Pause" aria-label="Pause">Ⅱ</button></div></div>
+<div class="cases" role="tablist" aria-label="share examples"><button role="tab" id="case-live324_wide" aria-controls="share-panel" data-case="live324_wide" aria-selected="true" tabindex="0">Living room</button><button role="tab" id="case-orbit15301" aria-controls="share-panel" data-case="orbit15301" aria-selected="false" tabindex="-1">Chapel</button><button role="tab" id="case-workshop_left" aria-controls="share-panel" data-case="workshop_left" aria-selected="false" tabindex="-1">Workshop</button><button role="tab" id="case-garage_right" aria-controls="share-panel" data-case="garage_right" aria-selected="false" tabindex="-1">Garage</button></div>
+<div class="stage" id="share-panel" role="tabpanel" aria-labelledby="case-live324_wide"></div></section>
+<section id="personalize" class="story"><div class="heading"><div><p class="eyebrow">Editable scene memory</p><h2 id="edit-title">Edit the memory.<br><em>Revisit the scene.</em></h2></div><div class="steps"><div class="edit-track">
+ <button data-step="0" aria-label="Memory to Memory Edit"><span>Memory</span><span>Memory Edit</span></button>
+ <button data-step="1">Revisit</button>
+ <div class="rail" aria-hidden="true"><i></i><i></i><i></i><span class="cursor"></span></div>
+</div><button data-step="2" class="compare">Compare</button><button class="replay" title="Replay" aria-label="Replay">↻</button><button class="pause" title="Pause" aria-label="Pause">Ⅱ</button></div></div>
+<div class="cases" role="tablist" aria-label="edit examples"><button role="tab" id="case-sofa" aria-controls="edit-panel" data-case="sofa" aria-selected="true" tabindex="0">Red sofa</button><button role="tab" id="case-motorcycle" aria-controls="edit-panel" data-case="motorcycle" aria-selected="false" tabindex="-1">Motorcycle</button><button role="tab" id="case-oranges" aria-controls="edit-panel" data-case="oranges" aria-selected="false" tabindex="-1">Oranges</button><button role="tab" id="case-vent" aria-controls="edit-panel" data-case="vent" aria-selected="false" tabindex="-1">Wall vent</button><button role="tab" id="case-plant" aria-controls="edit-panel" data-case="plant" aria-selected="false" tabindex="-1">Purple plant</button><button role="tab" id="case-art" aria-controls="edit-panel" data-case="art" aria-selected="false" tabindex="-1">Framed art</button><button role="tab" id="case-aquarium" aria-controls="edit-panel" data-case="aquarium" aria-selected="false" tabindex="-1">Aquarium</button><button role="tab" id="case-table" aria-controls="edit-panel" data-case="table" aria-selected="false" tabindex="-1">Teal table</button></div>
+<div class="stage" id="edit-panel" role="tabpanel" aria-labelledby="case-sofa"></div></section>
+<section id="compare">
+ <div class="heading"><div><p class="eyebrow">Method comparison</p><h2>Revisit <em>consistency</em></h2></div>
+ <div class="steps"><button data-path="0" aria-pressed="true">540° rotation</button><button data-path="1" aria-pressed="false">Original path</button></div></div>
+ <div id="results"></div>
+ <div class="results-foot"><button id="more" aria-expanded="false">Show all methods</button><span>MEt3R error <small>Low</small><i></i><small>High</small></span></div>
+</section>
+<section id="film"><div class="heading"><div><p class="eyebrow">The full story</p><h2 id="film-title">A scene to revisit,<br><em>share, and edit.</em></h2></div></div>
+  <div class="film-player" id="film-player"><video id="full-film" playsinline controls preload="none" poster="assets/full-film.jpg" aria-label="Complete TTT-Scene demonstration with English narration and subtitles" data-src="assets/full-film.mp4"></video><button id="film-start" type="button" aria-label="Play the full demonstration"><span class="film-play-circle" aria-hidden="true">▶</span><span>Play full film <small>4 min 08 sec · English narration</small></span></button></div>
+  <div class="chapter-list" aria-label="Film chapters"><button type="button" data-chapter="0"><span>Overview</span><time>0:00</time></button><button type="button" data-chapter="50.4"><span>Real-time exploration</span><time>0:50</time></button><button type="button" data-chapter="117.3"><span>Shared memory</span><time>1:57</time></button><button type="button" data-chapter="153.5"><span>Edited memory</span><time>2:33</time></button><button type="button" data-chapter="206.5"><span>More scenes</span><time>3:26</time></button></div>
+ </section>
+<section id="citation" aria-labelledby="citation-title">
+ <div class="heading">
+  <h2 id="citation-title"><em>Citation</em></h2>
+  <div class="resources"><a href="TTT-Scene.bib" download><i class="download-icon"></i>Download .bib</a><button id="copy-bib" type="button" class="primary"><i class="copy-icon"></i><span aria-live="polite">Copy BibTeX</span></button></div>
+ </div>
+ <pre><code id="bibtex">@misc{chen2026tttscene,
+  title  = {{TTT-Scene}: Persistent Scene Memory for Real-Time Interactive {4D} Scene Generation},
+  author = {YiPeng Chen and Zhichao Ye and Xiaoyu Zhang and Donghui Shen and
+            Chaoran Tian and Zhenzhou Fan and Guofeng Zhang and Haomin Liu},
+  year   = {2026},
+  note   = {Preprint}
+}</code></pre>
+</section>
+</main><footer><a href="assets/TTT-Scene.pdf" target="_blank" rel="noopener">TTT-Scene · PDF ↗</a><a href="#main">Back to top ↑</a></footer>
+</body></html>
