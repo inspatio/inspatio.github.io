@@ -79,13 +79,6 @@ h2{font-size:40px}
 .repo-icon{--icon:url(assets/research/icons/github.svg)}
 .box-icon{--icon:url(assets/research/icons/box.svg)}
 .movie-icon{--icon:url(assets/research/icons/play.svg)}
-.cite-icon{--icon:url(assets/research/icons/quote.svg)}
-.download-icon{--icon:url(assets/research/icons/download.svg)}
-.copy-icon{--icon:url(assets/research/icons/copy.svg)}
-#citation{border-top:1px solid var(--line)}
-#citation .heading{align-items:center}
-#citation pre{margin:0;border-left:2px solid var(--accent);padding:5px 0 5px 24px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px;line-height:1.75;tab-size:2}
-#copy-bib{min-width:138px;justify-content:center}
 @media(max-width:1250px){
  .resources>*{padding-inline:10px}
  .hero-intro{--title-size:38px}
@@ -107,8 +100,6 @@ h2{font-size:40px}
  .resources .pending{order:1}
 }
 @media(max-width:870px){
- #citation .resources{margin-top:18px}
- #citation pre{font-size:13px;padding-left:14px}
 }
 @media(max-width:720px){
  .site-header{display:none}
@@ -122,7 +113,6 @@ h2{font-size:40px}
  .byline{display:grid;grid-template-columns:repeat(2,max-content);column-gap:22px;text-align:left}
  .institutions{display:grid;gap:3px;text-wrap:balance}
  .resources>*{min-height:40px;padding-inline:10px}
- #citation pre{font-size:12px;line-height:1.65}
 }
 @media(max-width:400px){
  .resources>*{padding-inline:8px}
@@ -132,5 +122,4 @@ h2{font-size:40px}
  .hero-intro{--title-size:24px}
  .byline{font-size:13px}
  .resources>*{padding-inline:7px}
- #copy-bib{min-width:126px}
 }
